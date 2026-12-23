@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creative Captains — the game studio making Accord</title>
+  <meta name="description" content="Creative Captains is a game studio building Accord, a music education game for iOS and other mobile platforms.">
+  <link rel="canonical" href="https://games.creativecaptains.com/">
+  <meta name="theme-color" content="#0b1826">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Creative Captains">
+  <meta property="og:title" content="Creative Captains — the game studio making Accord">
+  <meta property="og:description" content="A game studio building Accord, a music education game for iOS and other mobile platforms.">
+  <meta property="og:url" content="https://games.creativecaptains.com/">
+  <meta property="og:image" content="https://games.creativecaptains.com/logo.png">
+  <meta property="og:image:width" content="500">
+  <meta property="og:image:height" content="500">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#accord">Skip to Accord</a>
+
+  <header class="top">
+    <a class="brand" href="/" aria-label="Creative Captains, home">
+      <img class="brand-mark" src="/logo-128.png" alt="" width="128" height="128">
+      <span>Creative Captains</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#accord">Accord</a>
+      <a href="#studio">Studio</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Game studio</p>
+      <h1>We make games that teach you <em>to hear.</em></h1>
+      <p class="lede">Creative Captains is building <strong>Accord</strong>, a music education game for iOS and other mobile platforms.</p>
+      <a class="cta" href="#accord">Meet Accord <span aria-hidden="true">↓</span></a>
+
+      <svg class="staff" viewBox="0 0 1800 240" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <path id="wave" d="M-600 0q150-16 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0 300 0"/>
+        </defs>
+        <use href="#wave" y="40"  class="line l1"/>
+        <use href="#wave" y="80"  class="line l2"/>
+        <use href="#wave" y="120" class="line l3"/>
+        <use href="#wave" y="160" class="line l4"/>
+        <use href="#wave" y="200" class="line l5"/>
+      </svg>
+    </section>
+
+    <section id="accord" class="accord">
+      <div class="accord-copy">
+        <p class="eyebrow">In development</p>
+        <h2>Accord</h2>
+        <p>Accord is a music education game. You learn how notes fit together by playing with them, the way you'd learn a harbour by sailing in and out of it.</p>
+        <dl class="platforms">
+          <div>
+            <dt>iOS</dt>
+            <dd>First port of call</dd>
+          </div>
+          <div>
+            <dt>Other mobile platforms</dt>
+            <dd>To follow</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="pad" aria-labelledby="pad-title">
+        <h3 id="pad-title">Pick three notes. Find a chord.</h3>
+        <p class="pad-note">A small toy for this page, not a screenshot of the game. Sound on.</p>
+        <div class="keys" role="group" aria-label="Notes">
+          <button type="button" class="key" data-note="0" aria-pressed="false">C</button>
+          <button type="button" class="key" data-note="1" aria-pressed="false">D</button>
+          <button type="button" class="key" data-note="2" aria-pressed="false">E</button>
+          <button type="button" class="key" data-note="3" aria-pressed="false">F</button>
+          <button type="button" class="key" data-note="4" aria-pressed="false">G</button>
+          <button type="button" class="key" data-note="5" aria-pressed="false">A</button>
+          <button type="button" class="key" data-note="6" aria-pressed="false">B</button>
+        </div>
+        <div class="readout">
+          <p class="chord" id="chord" aria-live="polite">Pick three notes</p>
+          <button type="button" class="play" id="play" disabled>Play together</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio" class="studio">
+      <p class="eyebrow">The studio</p>
+      <h2>Playing is the lesson.</h2>
+      <p>Creative Captains makes games where the thing you're doing for fun is the thing you're learning. Accord is our first voyage, and music is where we're starting.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span>© 2026 Creative Captains</span>
+    <span>games.creativecaptains.com</span>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
