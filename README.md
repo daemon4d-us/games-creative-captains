@@ -1,7 +1,8 @@
 # games-creative-captains
 
 Landing page for Creative Captains, the game studio making Accord.
-Served from Firebase Hosting at https://games.creativecaptains.com.
+Served from Firebase Hosting at https://creativecaptains.com
+(also at https://www.creativecaptains.com and https://games.creativecaptains.com).
 
 - `public/` is the whole site: static HTML, CSS and JS, no build step.
 - `firebase.json` holds the hosting config (clean URLs, security headers, caching).
