@@ -303,6 +303,93 @@ h2 {
   color: var(--muted);
 }
 
+/* Team */
+
+.team {
+  padding: clamp(4rem, 12vh, 8rem) var(--gutter);
+  background: var(--ink-2);
+  scroll-margin-top: 1rem;
+}
+.team h2 { max-width: 16ch; margin-top: .75rem; }
+
+.crew {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  margin: clamp(2rem, 5vw, 3rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.member {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(1rem, 3vw, 1.75rem);
+  max-width: 40rem;
+}
+
+.portrait {
+  position: relative;
+  flex: none;
+  width: clamp(5rem, 16vw, 7.5rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--ink);
+  border: 1px solid var(--ink-3);
+}
+.portrait .initials {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font: 500 clamp(1.5rem, 5vw, 2.25rem)/1 var(--display);
+  font-style: italic;
+  color: var(--brass);
+}
+.portrait img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.member h3 {
+  font: 600 clamp(1.375rem, 3vw, 1.75rem)/1.15 var(--display);
+  letter-spacing: -.01em;
+}
+.role {
+  margin-top: .3rem;
+  font-size: .9375rem;
+  font-weight: 600;
+  color: var(--brass);
+}
+.bio {
+  max-width: var(--measure);
+  margin-top: .75rem;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.25rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: .9375rem;
+}
+.links a {
+  text-decoration-color: var(--ink-3);
+  text-underline-offset: .25em;
+}
+.links a:hover { color: var(--brass); text-decoration-color: currentColor; }
+
+@media (max-width: 480px) {
+  .member { flex-direction: column; }
+}
+
 /* Footer */
 
 .foot {

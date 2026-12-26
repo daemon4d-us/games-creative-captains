@@ -1,3 +1,14 @@
+// Team portraits: if a photo is missing, remove it so the initials behind it show.
+(function () {
+  'use strict';
+
+  Array.prototype.forEach.call(document.querySelectorAll('.portrait img'), function (img) {
+    function drop() { img.remove(); }
+    if (img.complete && img.naturalWidth === 0) drop();
+    else img.addEventListener('error', drop);
+  });
+})();
+
 // Chord pad: pick three white keys, hear them, and see which triad they make.
 (function () {
   'use strict';
