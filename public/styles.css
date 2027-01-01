@@ -143,13 +143,13 @@ h2 {
   scroll-margin-top: 1rem;
 }
 
-.flight-title {
+.game-title {
   display: flex;
   align-items: center;
   gap: clamp(.9rem, 2.5vw, 1.5rem);
   margin-top: 1rem;
 }
-.flight-title img {
+.game-title img {
   flex: none;
   width: clamp(3.75rem, 9vw, 5.5rem);
   height: auto;
@@ -229,7 +229,6 @@ a.store:active { transform: translateY(0); }
 }
 
 .mozarts h2 {
-  margin-top: .75rem;
   font-size: clamp(2.5rem, 6.5vw, 4.5rem);
 }
 
