@@ -131,6 +131,10 @@ h2 {
 .games a:hover { color: var(--brass); }
 .games span { color: var(--muted); font-size: .9375rem; }
 
+.community { margin-top: 1.5rem; color: var(--muted); }
+.community a { color: var(--cream); text-underline-offset: .25em; }
+.community a:hover { color: var(--brass); }
+
 /* Vocal Flight */
 
 .flight {
@@ -437,6 +441,7 @@ a.store:active { transform: translateY(0); }
   font-size: .875rem;
   color: var(--muted);
 }
+.foot a:hover { color: var(--cream); }
 
 /* 404 */
 
