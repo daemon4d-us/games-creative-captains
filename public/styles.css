@@ -429,6 +429,44 @@ a.store:active { transform: translateY(0); }
   .member { flex-direction: column; }
 }
 
+/* Contact */
+
+.contact {
+  padding: clamp(4rem, 12vh, 8rem) var(--gutter);
+  scroll-margin-top: 1rem;
+}
+.contact h2 { font-size: clamp(2rem, 5vw, 3rem); }
+.contact p {
+  max-width: var(--measure);
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.contact p a { color: var(--cream); text-underline-offset: .25em; }
+.contact p a:hover { color: var(--brass); }
+
+.discord-icon { display: block; width: 1.5rem; height: 1.5rem; }
+
+.discord {
+  display: inline-flex;
+  align-items: center;
+  gap: .9rem;
+  margin-top: 1.75rem;
+  padding: .8rem 1.5rem .8rem 1rem;
+  background: var(--cream);
+  color: var(--ink);
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .15s ease, background-color .15s ease;
+}
+.discord .discord-icon { width: 2rem; height: 2rem; }
+.discord:hover { background: #fff7e6; transform: translateY(-2px); }
+.discord:active { transform: translateY(0); }
+
+.top nav { align-items: center; }
+.top nav .nav-icon { padding: .25rem 0; }
+
 /* Footer */
 
 .foot {
@@ -441,7 +479,6 @@ a.store:active { transform: translateY(0); }
   font-size: .875rem;
   color: var(--muted);
 }
-.foot a:hover { color: var(--cream); }
 
 /* 404 */
 
@@ -466,5 +503,5 @@ a.store:active { transform: translateY(0); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .key, .play, .store { transition: none; }
+  .key, .play, .store, .discord { transition: none; }
 }
