@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Creative Captains — the game studio making Accord</title>
-  <meta name="description" content="Creative Captains is a game studio building Accord, a music education game for iOS and other mobile platforms.">
+  <title>Creative Captains — game studio</title>
+  <meta name="description" content="Creative Captains is a game studio. Our games: Vocal Flight, coming to the App Store and Google Play in January 2027, and Little Mozarts, in development.">
   <link rel="canonical" href="https://games.creativecaptains.com/">
   <meta name="theme-color" content="#0b1826">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Creative Captains">
-  <meta property="og:title" content="Creative Captains — the game studio making Accord">
-  <meta property="og:description" content="A game studio building Accord, a music education game for iOS and other mobile platforms.">
+  <meta property="og:title" content="Creative Captains — game studio">
+  <meta property="og:description" content="Creative Captains is a game studio. Our games: Vocal Flight, coming to the App Store and Google Play in January 2027, and Little Mozarts, in development.">
   <meta property="og:url" content="https://games.creativecaptains.com/">
   <meta property="og:image" content="https://games.creativecaptains.com/logo.png">
   <meta property="og:image:width" content="500">
@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <a class="skip" href="#accord">Skip to Accord</a>
+  <a class="skip" href="#vocal-flight">Skip to games</a>
 
   <header class="top">
     <a class="brand" href="/" aria-label="Creative Captains, home">
@@ -34,8 +34,8 @@
       <span>Creative Captains</span>
     </a>
     <nav aria-label="Sections">
-      <a href="#accord">Accord</a>
-      <a href="#studio">Studio</a>
+      <a href="#vocal-flight">Vocal Flight</a>
+      <a href="#little-mozarts">Little Mozarts</a>
       <a href="#team">Team</a>
     </nav>
   </header>
@@ -43,35 +43,65 @@
   <main>
     <section class="hero">
       <p class="eyebrow">Game studio</p>
-      <h1>We make games that teach you <em>to hear.</em></h1>
-      <p class="lede">Creative Captains is building <strong>Accord</strong>, a music education game for iOS and other mobile platforms.</p>
-      <a class="cta" href="#accord">Meet Accord <span aria-hidden="true">↓</span></a>
-
-      <svg class="staff" viewBox="0 0 1800 240" preserveAspectRatio="none" aria-hidden="true">
-        <defs>
-          <path id="wave" d="M-600 0q150-16 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0 300 0"/>
-        </defs>
-        <use href="#wave" y="40"  class="line l1"/>
-        <use href="#wave" y="80"  class="line l2"/>
-        <use href="#wave" y="120" class="line l3"/>
-        <use href="#wave" y="160" class="line l4"/>
-        <use href="#wave" y="200" class="line l5"/>
-      </svg>
+      <h1>Creative Captains</h1>
+      <ul class="games">
+        <li>
+          <a href="#vocal-flight">Vocal Flight</a>
+          <span>Coming to the App Store and Google Play in January 2027</span>
+        </li>
+        <li>
+          <a href="#little-mozarts">Little Mozarts</a>
+          <span>In development</span>
+        </li>
+      </ul>
     </section>
 
-    <section id="accord" class="accord">
-      <div class="accord-copy">
+    <section id="vocal-flight" class="flight">
+      <div class="flight-copy">
+        <p class="eyebrow">Coming January 2027</p>
+        <div class="flight-title">
+          <img src="/vocal-flight/icon.webp" alt="" width="192" height="192">
+          <h2>Vocal Flight</h2>
+        </div>
+        <p>Vocal Flight is a music arcade game where your voice is the only controller. The higher you sing, the higher the ship flies, and every gate is labelled with the note that gets you through it.</p>
+        <ul class="flight-points">
+          <li>Calibrates to your vocal range from your lowest and highest notes.</li>
+          <li>Three modes: a three-minute warm-up, songs to sing along with, and an endless run of gates.</li>
+          <li>Pitch is detected on the device. Audio is not recorded or sent anywhere.</li>
+        </ul>
+        <!-- At release: turn each .store span into a link to its listing and change "Coming to" to "Download on the" / "Get it on". -->
+        <div class="stores">
+          <span class="store">
+            <span class="store-small">Coming to the</span>
+            <span class="store-name">App Store</span>
+          </span>
+          <span class="store">
+            <span class="store-small">Coming to</span>
+            <span class="store-name">Google Play</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="shots">
+        <img src="/vocal-flight/menu.webp" alt="Vocal Flight main menu with Warm up, Songs and Endless modes" width="540" height="960" loading="lazy">
+        <img src="/vocal-flight/gameplay.webp" alt="The ship flying through a gate marked A sharp 3 while the player sings that note" width="540" height="960" loading="lazy">
+        <img src="/vocal-flight/high-notes.webp" alt="A run of higher gates, G sharp 4 to D sharp 4, at a score of 15" width="540" height="960" loading="lazy">
+      </div>
+    </section>
+
+    <section id="little-mozarts" class="mozarts">
+      <div class="mozarts-copy">
         <p class="eyebrow">In development</p>
-        <h2>Accord</h2>
-        <p>Accord is a music education game. You learn how notes fit together by playing with them, the way you'd learn a harbour by sailing in and out of it.</p>
+        <h2>Little Mozarts</h2>
+        <p>Little Mozarts is a music education game about how notes fit together.</p>
         <dl class="platforms">
           <div>
             <dt>iOS</dt>
-            <dd>First port of call</dd>
+            <dd>First</dd>
           </div>
           <div>
             <dt>Other mobile platforms</dt>
-            <dd>To follow</dd>
+            <dd>Later</dd>
           </div>
         </dl>
       </div>
@@ -95,15 +125,8 @@
       </div>
     </section>
 
-    <section id="studio" class="studio">
-      <p class="eyebrow">The studio</p>
-      <h2>Playing is the lesson.</h2>
-      <p>Creative Captains makes games where the thing you're doing for fun is the thing you're learning. Accord is our first voyage, and music is where we're starting.</p>
-    </section>
-
     <section id="team" class="team">
-      <p class="eyebrow">The team</p>
-      <h2>A crew of one, for now.</h2>
+      <h2>Team</h2>
       <ul class="crew">
         <li class="member">
           <div class="portrait">
@@ -114,7 +137,7 @@
           <div class="member-copy">
             <h3>Dmitry Sid</h3>
             <p class="role">Founder, CEO &amp; CTO</p>
-            <p class="bio">Dmitry started Creative Captains and is building Accord, from the first sketch of the idea to the code that plays the notes.</p>
+            <p class="bio">Dmitry started Creative Captains and is building Vocal Flight and Little Mozarts.</p>
             <ul class="links">
               <li><a href="https://www.linkedin.com/in/sidorenkodmitry/" rel="me noopener">LinkedIn</a></li>
             </ul>
@@ -125,7 +148,7 @@
   </main>
 
   <footer class="foot">
-    <span>© 2026 Creative Captains</span>
+    <span>© 2027 Creative Captains</span>
     <span>games.creativecaptains.com</span>
   </footer>
 

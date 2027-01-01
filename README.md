@@ -1,6 +1,6 @@
 # games-creative-captains
 
-Landing page for Creative Captains, the game studio making Accord.
+Landing page for Creative Captains, the game studio behind Vocal Flight and Little Mozarts.
 Served from Firebase Hosting at https://creativecaptains.com
 (also at https://www.creativecaptains.com and https://games.creativecaptains.com).
 
